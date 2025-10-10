@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IBM News Feed</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#0F62FE',
+secondary: '#393939'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+},
+fontFamily: {
+'ibm': ['IBM Plex Sans', 'sans-serif']
+}
+}
+}
+}
+</script>
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+body {
+font-family: 'IBM Plex Sans', sans-serif;
+}
+.news-card {
+transition: all 0.2s ease-in-out;
+}
+.news-card:hover {
+transform: translateY(-2px);
+box-shadow: 0 8px 25px rgba(15, 98, 254, 0.1);
+}
+.floating-action {
+transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.floating-action:hover {
+transform: scale(1.1);
+}
+</style>
+</head>
+<body class="bg-gray-50 font-ibm">
+<header class="fixed top-0 w-full bg-white shadow-sm z-50 border-b border-gray-100">
+<div class="flex items-center justify-between px-4 py-3">
+<div class="flex items-center space-x-3">
+<div class="w-8 h-8 bg-primary rounded-sm flex items-center justify-center">
+<span class="text-white font-bold text-sm">IBM</span>
+</div>
+<h1 class="text-lg font-semibold text-secondary">News Feed</h1>
+</div>
+<div class="flex items-center space-x-4">
+<button class="w-10 h-10 flex items-center justify-center text-secondary hover:bg-gray-100 rounded-full cursor-pointer transition-colors">
+<i class="ri-search-line ri-lg"></i>
+</button>
+<button class="w-10 h-10 flex items-center justify-center text-secondary hover:bg-gray-100 rounded-full cursor-pointer transition-colors">
+<i class="ri-more-2-line ri-lg"></i>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-16 pb-6 px-4">
+<div class="flex items-center justify-center space-x-6 mb-6">
+<button class="floating-action w-14 h-14 bg-primary text-white rounded-full shadow-lg flex items-center justify-center cursor-pointer">
+<i class="ri-home-fill ri-xl"></i>
+</button>
+<button class="floating-action w-14 h-14 bg-white text-secondary rounded-full shadow-lg flex items-center justify-center cursor-pointer border border-gray-200">
+<i class="ri-bookmark-line ri-xl"></i>
+</button>
+</div>
+<div class="space-y-4">
+<article class="news-card bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden cursor-pointer">
+<div class="flex p-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden mr-4 flex-shrink-0">
+<img src="https://readdy.ai/api/search-image?query=Modern%20technology%20innovation%20artificial%20intelligence%20data%20center%20servers%20blue%20lighting%20professional%20corporate%20environment&width=80&height=80&seq=news1&orientation=squarish" alt="AI Technology" class="w-full h-full object-cover object-top">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-semibold text-secondary text-sm leading-tight mb-2 line-clamp-2">IBM Unveils Revolutionary AI Platform for Enterprise Data Management</h3>
+<a href="https://readdy.ai/home/ddf93a3d-4e6c-4768-8af8-90f9f7e86c3f/ca12fea1-1087-49b0-b8cb-5f35b845bd2e" data-readdy="true">
+<p class="text-xs text-gray-600 mb-2 line-clamp-2 cursor-pointer hover:text-primary transition-colors">The new platform promises to transform how businesses handle complex data analytics and machine learning workflows...</p>
+</a>
+<div class="flex items-center justify-between text-xs text-gray-500">
+<span>IBM Research</span>
+<span>2 hours ago</span>
+</div>
+</div>
+</div>
+</article>
+<article class="news-card bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden cursor-pointer">
+<div class="flex p-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden mr-4 flex-shrink-0">
+<img src="https://readdy.ai/api/search-image?query=Cloud%20computing%20infrastructure%20network%20security%20cybersecurity%20digital%20transformation%20modern%20office%20environment%20professional&width=80&height=80&seq=news2&orientation=squarish" alt="Cloud Security" class="w-full h-full object-cover object-top">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-semibold text-secondary text-sm leading-tight mb-2 line-clamp-2">Enhanced Security Features Roll Out Across IBM Cloud Services</h3>
+<p class="text-xs text-gray-600 mb-2 line-clamp-2">New zero-trust architecture and advanced threat detection capabilities are now available to all enterprise customers...</p>
+<div class="flex items-center justify-between text-xs text-gray-500">
+<span>IBM Cloud</span>
+<span>4 hours ago</span>
+</div>
+</div>
+</div>
+</article>
+<article class="news-card bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden cursor-pointer">
+<div class="flex p-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden mr-4 flex-shrink-0">
+<img src="https://readdy.ai/api/search-image?query=Quantum%20computing%20laboratory%20scientist%20researcher%20working%20with%20quantum%20computer%20advanced%20technology%20innovation%20futuristic&width=80&height=80&seq=news3&orientation=squarish" alt="Quantum Computing" class="w-full h-full object-cover object-top">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-semibold text-secondary text-sm leading-tight mb-2 line-clamp-2">Breakthrough in Quantum Computing Achieves 1000-Qubit Milestone</h3>
+<p class="text-xs text-gray-600 mb-2 line-clamp-2">IBM's latest quantum processor demonstrates unprecedented computational capabilities for complex problem solving...</p>
+<div class="flex items-center justify-between text-xs text-gray-500">
+<span>IBM Quantum</span>
+<span>6 hours ago</span>
+</div>
+</div>
+</div>
+</article>
+<article class="news-card bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden cursor-pointer">
+<div class="flex p-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden mr-4 flex-shrink-0">
+<img src="https://readdy.ai/api/search-image?query=Business%20partnership%20handshake%20corporate%20collaboration%20global%20expansion%20international%20business%20meeting%20professional&width=80&height=80&seq=news4&orientation=squarish" alt="Partnership" class="w-full h-full object-cover object-top">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-semibold text-secondary text-sm leading-tight mb-2 line-clamp-2">Strategic Partnership Expands IBM Watson AI Capabilities Globally</h3>
+<p class="text-xs text-gray-600 mb-2 line-clamp-2">Collaboration with leading technology partners brings advanced AI solutions to emerging markets worldwide...</p>
+<div class="flex items-center justify-between text-xs text-gray-500">
+<span>IBM Watson</span>
+<span>8 hours ago</span>
+</div>
+</div>
+</div>
+</article>
+<article class="news-card bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden cursor-pointer">
+<div class="flex p-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden mr-4 flex-shrink-0">
+<img src="https://readdy.ai/api/search-image?query=Sustainable%20technology%20green%20energy%20data%20center%20renewable%20energy%20environmental%20responsibility%20corporate%20sustainability&width=80&height=80&seq=news5&orientation=squarish" alt="Sustainability" class="w-full h-full object-cover object-top">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-semibold text-secondary text-sm leading-tight mb-2 line-clamp-2">IBM Commits to Carbon Neutral Operations by 2030</h3>
+<p class="text-xs text-gray-600 mb-2 line-clamp-2">Comprehensive sustainability initiative includes renewable energy adoption and innovative cooling technologies...</p>
+<div class="flex items-center justify-between text-xs text-gray-500">
+<span>IBM Sustainability</span>
+<span>12 hours ago</span>
+</div>
+</div>
+</div>
+</article>
+<article class="news-card bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden cursor-pointer">
+<div class="flex p-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden mr-4 flex-shrink-0">
+<img src="https://readdy.ai/api/search-image?query=Software%20development%20programming%20code%20automation%20DevOps%20continuous%20integration%20modern%20workplace%20technology%20professional&width=80&height=80&seq=news6&orientation=squarish" alt="Software Development" class="w-full h-full object-cover object-top">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-semibold text-secondary text-sm leading-tight mb-2 line-clamp-2">New Developer Tools Streamline Application Modernization Process</h3>
+<p class="text-xs text-gray-600 mb-2 line-clamp-2">Enhanced IDE integration and automated migration tools help enterprises transition legacy applications to cloud-native...</p>
+<div class="flex items-center justify-between text-xs text-gray-500">
+<span>IBM Developer</span>
+<span>1 day ago</span>
+</div>
+</div>
+</div>
+</article>
+<article class="news-card bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden cursor-pointer">
+<div class="flex p-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden mr-4 flex-shrink-0">
+<img src="https://readdy.ai/api/search-image?query=Healthcare%20technology%20medical%20AI%20digital%20health%20innovation%20hospital%20technology%20patient%20care%20modern%20medical%20equipment&width=80&height=80&seq=news7&orientation=squarish" alt="Healthcare AI" class="w-full h-full object-cover object-top">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-semibold text-secondary text-sm leading-tight mb-2 line-clamp-2">AI-Powered Healthcare Solutions Show Promising Clinical Results</h3>
+<p class="text-xs text-gray-600 mb-2 line-clamp-2">Clinical trials demonstrate significant improvements in diagnostic accuracy and treatment personalization...</p>
+<div class="flex items-center justify-between text-xs text-gray-500">
+<span>IBM Healthcare</span>
+<span>1 day ago</span>
+</div>
+</div>
+</div>
+</article>
+<article class="news-card bg-white rounded-lg shadow-sm border border-gray-100 overflow-hidden cursor-pointer">
+<div class="flex p-4">
+<div class="w-20 h-20 rounded-lg overflow-hidden mr-4 flex-shrink-0">
+<img src="https://readdy.ai/api/search-image?query=Financial%20technology%20fintech%20blockchain%20digital%20banking%20cybersecurity%20financial%20services%20innovation%20modern%20office&width=80&height=80&seq=news8&orientation=squarish" alt="Financial Services" class="w-full h-full object-cover object-top">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="font-semibold text-secondary text-sm leading-tight mb-2 line-clamp-2">Blockchain Technology Transforms Financial Services Infrastructure</h3>
+<p class="text-xs text-gray-600 mb-2 line-clamp-2">Major financial institutions adopt IBM's blockchain platform for secure cross-border transactions and smart contracts...</p>
+<div class="flex items-center justify-between text-xs text-gray-500">
+<span>IBM Blockchain</span>
+<span>2 days ago</span>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="flex justify-center mt-8">
+<button class="px-6 py-3 bg-primary text-white rounded-button font-medium cursor-pointer hover:bg-blue-700 transition-colors !rounded-button">
+Load More Articles
+</button>
+</div>
+</main>
+<script id="news-interaction">
+document.addEventListener('DOMContentLoaded', function() {
+const newsCards = document.querySelectorAll('.news-card');
+const floatingActions = document.querySelectorAll('.floating-action');
+const loadMoreBtn = document.querySelector('button:last-child');
+newsCards.forEach(card => {
+card.addEventListener('click', function() {
+const headline = this.querySelector('h3').textContent;
+console.log('Opening article:', headline);
+});
+});
+floatingActions.forEach((action, index) => {
+action.addEventListener('click', function() {
+floatingActions.forEach(btn => btn.classList.remove('bg-primary', 'text-white'));
+floatingActions.forEach(btn => btn.classList.add('bg-white', 'text-secondary'));
+this.classList.remove('bg-white', 'text-secondary');
+this.classList.add('bg-primary', 'text-white');
+if (index === 0) {
+console.log('Home feed selected');
+} else {
+console.log('Bookmarks selected');
+}
+});
+});
+loadMoreBtn.addEventListener('click', function() {
+this.textContent = 'Loading...';
+this.disabled = true;
+setTimeout(() => {
+this.textContent = 'Load More Articles';
+this.disabled = false;
+}, 2000);
+});
+});
+</script>
+<script id="scroll-behavior">
+document.addEventListener('DOMContentLoaded', function() {
+let lastScrollTop = 0;
+const header = document.querySelector('header');
+window.addEventListener('scroll', function() {
+const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+if (scrollTop > lastScrollTop && scrollTop > 100) {
+header.style.transform = 'translateY(-100%)';
+} else {
+header.style.transform = 'translateY(0)';
+}
+lastScrollTop = scrollTop;
+});
+});
+</script>
+<script id="search-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const searchBtn = document.querySelector('header button:first-of-type');
+const moreBtn = document.querySelector('header button:last-of-type');
+searchBtn.addEventListener('click', function() {
+console.log('Search functionality activated');
+this.querySelector('i').classList.toggle('ri-search-line');
+this.querySelector('i').classList.toggle('ri-close-line');
+});
+moreBtn.addEventListener('click', function() {
+console.log('More options menu opened');
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'wqQxwStb-IcHzlfC9GvxnQ';
+    window.host = 'readdy.ai';
+</script>
